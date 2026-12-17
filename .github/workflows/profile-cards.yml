@@ -1,0 +1,54 @@
+name: Profile cards
+
+on:
+  schedule:
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'profile/**'
+      - '!profile/cards/**'
+      - 'package*.json'
+      - '.github/workflows/profile-cards.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.ref == 'refs/heads/main' && github.repository == 'Saimper/Saimper'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '22'
+          package-manager-cache: false
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Consultar métricas públicas
+        run: node profile/fetch.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Generar y verificar las tarjetas
+        run: |
+          npm run render
+          npm test
+          python3 -c 'import glob, xml.etree.ElementTree as ET; [ET.parse(f) for f in glob.glob("profile/cards/*.svg")]'
+      - name: Actualizar solo si hay cambios
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git add -- README.md profile/cards/*.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name Saimper
+          git config user.email 105252075+Saimper@users.noreply.github.com
+          git commit -m "Actualizar las métricas del perfil"
+          git -c 'credential.helper=!gh auth git-credential' push origin HEAD:main

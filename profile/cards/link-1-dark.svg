@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="98" viewBox="0 0 300 98" role="img">
+<title>Portafolio</title>
+<style>
+@font-face{font-family:JB;src:url(data:font/woff2;base64,d09GMgABAAAAAARAABAAAAAACHAAAAPmAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhxaBmA/U1RBVEwAbBEICoUMhB4LGgABNgIkAzAEIAWEKAcgDAcb0AbInoWxe6LZiklM9Km3PiUe/j+ned+XnZNIw8xl2iYte0rM6wEu047QQ2vuRjJrfjM3xP9/dkzshsZ1TCLVG0m0kSzR/wCxsDtFTPHdweX0r7bYmIJlGb81J/3A1phAgebxWFRUFEjZsjRKI4uAG3Q3KRhfPZVAI0CSCUkoKQk1ciGQ66STmDUnlAKdSlCtBoHcKDN0DByGJxO4AvoRq1YEIcj/lvoFyXHyaVQJdGYqDCVgqj0OkurwOWld/KpMqmRuwEK2PbZQxDQgUceVD3+TBTMA8LZlcPbv/4fI/o1B3UDc9dl7pD7pQ3RTFkKthFYSeknnHVfANJxwNlGiNRVaKcmEFM1AIEGU41fiXdI6AAkZWskEWilZB2ihmUyyDCEHKalqwFVpFrh73OE2jf4WN7mxAIm91WpNQSPQLou8jR+r0AqQSZqqCtgSEldpXNe5aJU3bdGkTcveolzsPHxY/aFDeZ6yYud70XAkz1dXjkTDe0URDQfyyq52+XvvTSiU8sgH1v+tIYZoK1G/v8jyKCbpMfxhYiIV0VHcOBUaV44ciQIv1b8xaNjukBEN22CHEQqKHFSu79zH4ZQLxSrlPgh1F5kaV5aTRRQbG+rxpU6qvBkNbxU731D/+qoPn3u8Wkc6HXoqr/a2e1zQHjfDodM77Lo2+LVuzY7ZcKQwu3gxcnDdf4mH6Imd88+dWSDrZHoTZYdHTAseYcIQMEh8ZwMa9xuwDw5Xbt9x+/rZM9HQ5ba7Ov3UYd2/H2b5jjcf3tH885kddkYGeYKg4vv5Hd2UUDV1RRLWzjpKqV6x784YvUwpXSWJZcfu9NErt+Jc1j7qrzS8ph3zNeFK/S7H9imgUWibC8+HZ3OlFXZ13HinHn1v2AgKC5NxP/+cvPm2k297b8d7jNeekoQXMq+f6nbMdD6FXY9B6qOMGkWzYmcOy4E0KGtinRNIY0q/P/nTJ1ubTvqtNsu+h48OPHgrOP7DfT//NbHaO63LvkWNBILvYk/rBlj/t5uAxjU0ahrmHUiBCfTScZiACOS+SY7PBBq5Rq3n1Wx1WiahUJGJUh1e92UhDAO8LEyaeFSYmeD0/tKwsKyDNYIa/QzJCBrpAaFMbwNN6bn6BX/nClVlhAo/jFCCUMKyMpCWshlZSF4BFpCFOTQQkIqmsKqKKvF0mDY0BqgoAI0wJDAMZ3XZ7Ey0gINxO0gY8tm0EkJjgQ1yWVjrVFWzpfGAEDTCsADvZlUDsh1stWqZhqo1WdTS0ulasILqA0mo35Y4VquUGgw11HHQ4PtaSBJHqSqTHjCu9OkuvoyLrnoMBULyy1G9aKUrAAA=) format("woff2");font-weight:500}
+  text{font-family:JB,"JetBrains Mono",monospace;font-variant-ligatures:none}
+@media (prefers-reduced-motion:no-preference){
+  .pop,.drop,.flip,.reveal,.branch,.sweep,.noise{
+    transform-box:fill-box;transform-origin:center;animation:pop 12s ease-out var(--d,0s) infinite both
+  }
+  @keyframes pop{0%,99%,100%{opacity:0;transform:scale(.24)}3%{opacity:1;transform:scale(1.06)}5%,96%{opacity:1;transform:scale(1)}}
+  .drop{animation-name:drop}
+  @keyframes drop{0%,100%{opacity:0;transform:translateY(-36px)}3%{transform:translateY(2px)}5%,96%{opacity:1;transform:translateY(0)}}
+  .flip{animation-name:flip}
+  @keyframes flip{0%,100%{opacity:0;transform:scaleX(.04)}4%,96%{opacity:1;transform:scaleX(1)}}
+  .reveal{animation-name:reveal}
+  @keyframes reveal{0%,100%{opacity:0;transform:translateX(-10px)}4%,96%{opacity:1;transform:translateX(0)}}
+}
+</style>
+<rect x="1" y="1" width="298" height="96" rx="18" fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/>
+<g class="flip" style="--d:0s"><g transform="translate(51 31) scale(1.5)"><path fill="none" stroke="#FBF3EC" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M2 12h20M12 2Q3 12 12 22Q21 12 12 2Z"/></g><text x="105" y="57" font-size="24" fill="#FBF3EC" >Portafolio</text></g>
+</svg>

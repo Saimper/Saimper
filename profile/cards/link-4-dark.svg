@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="98" viewBox="0 0 300 98" role="img">
+<title>Correo</title>
+<style>
+@font-face{font-family:JB;src:url(data:font/woff2;base64,d09GMgABAAAAAANkABAAAAAABsAAAAMIAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbHhwoBmA/U1RBVEwATBEICoJwglMLDAABNgIkAwwEIAWEKAcgDAcbgwUR1Zujyb46MA8N5V+DgSdah9RhkMaVvMD3O9Jkzp608fC83b+/9pm5L5BR0S2oD7VQmXTftbqg/wH8fQeAyY5uWoARRoskQHxvGwaalpKUnUdzG5DKRcQjS4ykkl9lYvN/Tb0ogvsEZ2d8VBSFlXYW41EU0HACFbQ34eneAS0KaSA0EDc9FP2k4DPp0W6ZlLLDZ40IlAYkIeRCoKTaaovBQ0dPVlwOHwUommoqwbsVVy/YvFZZ2DmUp+nxnwLpyMoxqh2PuTpGfxIlCDv8v5ED8ZVBNmbvPlD2LlrXFxdvkJqmN9RXEEJxCZUlNJa2LVu+ObBi84LVUU6oLJcJKcqDQIIoxH/EN9J0kJChskygslx3lFRckgyyxDobPwq9OrMoABDio8qBAiiJIuzEZSAHhCSJ+jVLVixbdcER98h2R5Q6aqbk7p2OTKRdKx89UmoXSUS4SvPtUUrVeFbs9pfTCNNYCMhTg1rkwEqFUkpN3v0UQMm7w6ldicGLO3adP2DwwK7zrtODBy/q1HXuwNU9Pu3W7dvuQ7p/1+LPuq8e4PPeYa1KDFrcucu8/qe0y9wSDxq8qHM964CFk9v2+bFnu1PrVpUasm1inUENe/ca0LNH7wF9avxLq+KDF3XqMm/AidZl7qJOuVAX64SaeFGnQXPHTfQ40fPTbl2/7Xmix3eWNl2+omb9/jPGzBwzfenqeU3W1e71oEuXhz1nAYHUNT/3Sl/s5Xr/XzzL/sbbX26cwds3P/3zqyZpevYnRRIIfpGVpgP16hMEkcM2OdN4Y421VKDgdHHPigQAyCSUciQTeQl89quC0NIrkJR1B2R6Wt+fMyioaSpdpLm2LUFpDRUu4FXhcnjJX1teScXE4JA/VsgqcmVU1e7PlJDViVVZgZQvr8GHxT70ExgqJXgVtsvtZrNmJz1laR78Wk/UFhUBEzoT2g8h9sUBBWzXM4aPgVgnWZd5FEEzUsG+rmQoShjLqorlbrUSCr9X4yUJbvXBuKvTs8lIuH1k20SUX8XH/Y/y4wAAAA==) format("woff2");font-weight:500}
+  text{font-family:JB,"JetBrains Mono",monospace;font-variant-ligatures:none}
+@media (prefers-reduced-motion:no-preference){
+  .pop,.drop,.flip,.reveal,.branch,.sweep,.noise{
+    transform-box:fill-box;transform-origin:center;animation:pop 12s ease-out var(--d,0s) infinite both
+  }
+  @keyframes pop{0%,99%,100%{opacity:0;transform:scale(.24)}3%{opacity:1;transform:scale(1.06)}5%,96%{opacity:1;transform:scale(1)}}
+  .drop{animation-name:drop}
+  @keyframes drop{0%,100%{opacity:0;transform:translateY(-36px)}3%{transform:translateY(2px)}5%,96%{opacity:1;transform:translateY(0)}}
+  .flip{animation-name:flip}
+  @keyframes flip{0%,100%{opacity:0;transform:scaleX(.04)}4%,96%{opacity:1;transform:scaleX(1)}}
+  .reveal{animation-name:reveal}
+  @keyframes reveal{0%,100%{opacity:0;transform:translateX(-10px)}4%,96%{opacity:1;transform:translateX(0)}}
+}
+</style>
+<rect x="1" y="1" width="298" height="96" rx="18" fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/>
+<g class="flip" style="--d:0.6s"><g transform="translate(80 31) scale(1.5)"><path fill="none" stroke="#FBF3EC" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M2 5h20v14H2zM2 6l10 8L22 6"/></g><text x="134" y="57" font-size="24" fill="#FBF3EC" >Correo</text></g>
+</svg>

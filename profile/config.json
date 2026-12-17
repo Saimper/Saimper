@@ -1,0 +1,34 @@
+{
+  "username": "Saimper",
+  "name": "Joel Solano",
+  "headline": "JOEL",
+  "role": "Desarrollador full-stack · Laravel y Vue",
+  "location": "Sincelejo, Sucre, Colombia",
+  "avatar": { "left": 164, "top": 26, "size": 145 },
+  "about": [
+    ["Modernizo VICIdial con Laravel y Vue para call centers", "hoy"],
+    ["Me uní a IT System Solutions en Panamá como desarrollador full-stack", "feb 2026"],
+    ["Me incorporé al equipo de TI de Comaderas", "sep 2024"],
+    ["Empecé a desarrollar aplicaciones web como freelance", "ene 2024"],
+    ["Trabajé en pruebas de software en ParqueSoft", "abr 2023"],
+    ["Inicié Ingeniería de Sistemas en la CUN", "ago 2021"]
+  ],
+  "stack": [
+    ["PHP", "Php"], ["Laravel", "Laravel"], ["MySQL", "Mysql"], ["Vue.js", "Vuedotjs"],
+    ["JavaScript", "Javascript"], ["Tailwind CSS", "Tailwindcss"], ["Astro", "Astro"], ["Node.js", "Nodedotjs"],
+    ["Git", "Git"], ["GitHub", "Github"], ["Docker", "Docker"], ["Linux", "Linux"],
+    ["Nginx", "Nginx"], ["Pest", "Pest"], ["PHPStan", "Phpstan"], ["n8n", "N8n"]
+  ],
+  "projects": [
+    {"name":"crm1.0","description":"CRM para equipos de cobranza, ventas y atención al cliente en operaciones BPO.","language":"PHP","tags":["Laravel","MySQL","Multi-tenant"]},
+    {"name":"Help-Desk","description":"Mesa de ayuda para registrar incidencias y atender solicitudes de soporte.","language":"PHP","tags":["Laravel","Blade"]},
+    {"name":"Tienda-Web","description":"Gestión de inventario, clientes y ventas para una tienda.","language":"PHP","tags":["Laravel","MySQL"]},
+    {"name":"Portafolio-JoelDev","description":"Mi portafolio con proyectos web y experiencia profesional.","language":"Astro","tags":["Web","Portafolio"]}
+  ],
+  "links": [
+    ["Portafolio", "Web", "https://portafolio-joel-dev.vercel.app/"],
+    ["GitHub", "Github", "https://github.com/Saimper"],
+    ["LinkedIn", "Linkedin", "https://www.linkedin.com/in/joel-solano-765561269/"],
+    ["Correo", "Mail", "mailto:joeldavidsolanooerez@gmail.com"]
+  ]
+}
