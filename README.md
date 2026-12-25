@@ -11,12 +11,12 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><img src="./profile/cards/stats-light.svg" width="49%" alt="Últimos 12 meses, 199 commits, 8 PR y 0 issues. En total, 9 estrellas y 20 repositorios públicos."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><img src="./profile/cards/stats-light.svg" width="49%" alt="Últimos 12 meses, 200 commits, 8 PR y 0 issues. En total, 9 estrellas y 20 repositorios públicos."></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"><img src="./profile/cards/languages-light.svg" width="49%" alt="Porcentaje de código en repositorios propios sin forks. PHP 81%, CSS 11%, JavaScript 4%, Blade 3%, Otros 1%."></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><img src="./profile/cards/streak-light.svg" width="100%" alt="214 contribuciones (21 dic 25 – 24 dic 26). Racha actual de 7 días (17 dic 26 – 23 dic 26). Mejor racha de 7 días (17 dic 26 – 23 dic 26)."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><img src="./profile/cards/streak-light.svg" width="100%" alt="215 contribuciones (21 dic 25 – 25 dic 26). Racha actual de 8 días (17 dic 26 – 24 dic 26). Mejor racha de 8 días (17 dic 26 – 24 dic 26)."></picture>
 </p>
 
 <p align="center">
